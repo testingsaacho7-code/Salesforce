@@ -1,0 +1,43 @@
+<template>
+    <lightning-card title="Event Registration">
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                label="Attendee Name"
+                value={attendeeName}
+                onchange={handleNameChange}>
+            </lightning-input>
+
+            <lightning-input
+                label="Email"
+                type="email"
+                value={attendeeEmail}
+                onchange={handleEmailChange}>
+            </lightning-input>
+
+            <!-- Event Dropdown -->
+            <lightning-combobox
+                label="Select Event"
+                value={eventId}
+                options={eventOptions}
+                onchange={handleEventChange}>
+            </lightning-combobox>
+
+            <!-- Session Dropdown -->
+            <lightning-combobox
+                label="Select Session"
+                value={sessionId}
+                options={sessionOptions}
+                onchange={handleSessionChange}>
+            </lightning-combobox>
+
+            <lightning-button
+                label="Register"
+                variant="brand"
+                class="slds-m-top_medium"
+                onclick={handleRegister}>
+            </lightning-button>
+
+        </div>
+    </lightning-card>
+</template>
